@@ -1,0 +1,20 @@
+{
+  "name": "mcp-api-backend",
+  "version": "1.0.0",
+  "description": "MCP Database API Server for Azure",
+  "main": "mcp-api-server.js",
+  "scripts": {
+    "start": "node mcp-api-server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.1.5",
+    "mssql": "^11.0.1",
+    "pg": "^8.11.3",
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  }
+}
